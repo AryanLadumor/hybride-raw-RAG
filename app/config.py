@@ -8,6 +8,8 @@ class Settings(BaseSettings):
     qdrant_host: str
     qdrant_api_key: str
     gemini_api_key: str
+    gemini_model: str = "gemini-3.5-flash-lite"
+    public_demo: bool = False
 
     ollama_host: str = "http://localhost:11434"
     embedding_model: str = "nomic-embed-text:latest"
