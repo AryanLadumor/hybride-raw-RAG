@@ -3,6 +3,7 @@ from fastapi.responses import FileResponse
 from pathlib import Path
 from app.config import settings
 from app.routers.query import router as query_router
+from app.routers.documents import router as documents_router
 
 app = FastAPI(
     title="Hybrid RAG API",
@@ -10,6 +11,7 @@ app = FastAPI(
 )
 
 app.include_router(query_router)
+app.include_router(documents_router)
 
 
 @app.get("/demo", include_in_schema=False)
@@ -19,9 +21,7 @@ def demo():
 
 @app.get("/")
 def root():
-    if settings.public_demo:
-        return demo()
-    return {"message": "Hybrid RAG API is running"}
+    return demo()
 
 
 @app.get("/health")

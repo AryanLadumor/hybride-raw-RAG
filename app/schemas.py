@@ -1,10 +1,12 @@
 from pydantic import BaseModel, ConfigDict, Field
+from typing import Literal
 
 
 class QueryRequest(BaseModel):
     model_config = ConfigDict(str_strip_whitespace=True, extra="forbid")
 
     question: str = Field(min_length=1, max_length=2000)
+    scope: Literal["uploads", "samples"] = "uploads"
 
 
 class SourcePayload(BaseModel):

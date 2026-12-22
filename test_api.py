@@ -5,8 +5,6 @@ import httpx
 from fastapi.testclient import TestClient
 
 from app.main import app
-from app.config import settings
-from app.routers.query import demo_requests
 from app.querying.generate_response import INSUFFICIENT_EVIDENCE
 
 
@@ -28,7 +26,7 @@ class QueryAPITests(unittest.TestCase):
 
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.json(), result)
-        query.assert_called_once_with("Who founded SpaceX?")
+        query.assert_called_once_with("Who founded SpaceX?", scope="uploads")
 
     def test_invalid_requests(self):
         invalid = [{}, {"question": ""}, {"question": "   "}, {"question": None},
@@ -78,18 +76,7 @@ class QueryAPITests(unittest.TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertIn("text/html", response.headers["content-type"])
         self.assertIn("Hybrid RAG", response.text)
-        with patch.object(settings, "public_demo", True):
-            self.assertIn("text/html", self.client.get("/").headers["content-type"])
-
-    def test_public_demo_rate_limit(self):
-        demo_requests.clear()
-        self.addCleanup(demo_requests.clear)
-        result = {"answer": "Example", "sources": []}
-        with patch.object(settings, "public_demo", True), patch("app.routers.query.run_query", return_value=result) as query:
-            for _ in range(5):
-                self.assertEqual(self.client.post("/query", json={"question": "Test"}).status_code, 200)
-            self.assertEqual(self.client.post("/query", json={"question": "Test"}).status_code, 429)
-            self.assertEqual(query.call_count, 5)
+        self.assertIn("text/html", self.client.get("/").headers["content-type"])
 
 
 if __name__ == "__main__":

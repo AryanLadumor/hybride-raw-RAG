@@ -1,9 +1,0 @@
-.git
-.env
-.env.*
-.venv
-venv
-__pycache__
-**/__pycache__
-*.pyc
-test_*.py

@@ -9,16 +9,17 @@ class Settings(BaseSettings):
     qdrant_api_key: str
     gemini_api_key: str
     gemini_model: str = "gemini-3.5-flash-lite"
-    public_demo: bool = False
 
     ollama_host: str = "http://localhost:11434"
     embedding_model: str = "nomic-embed-text:latest"
     embedding_dimensions: int = 768
     embedding_collection: str = "people_nomic_v15_python"
+    upload_database: Path = BASE_DIR / "data" / "uploads.sqlite3"
 
     model_config = SettingsConfigDict(
         env_file=BASE_DIR / ".env",
-        env_file_encoding="utf-8"
+        env_file_encoding="utf-8",
+        extra="ignore"
     )
 
 

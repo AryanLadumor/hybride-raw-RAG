@@ -81,7 +81,7 @@ class QueryTests(unittest.TestCase):
         with patch.dict(sys.modules, {dense_module.__name__: dense_module}), \
              patch("app.querying.query.create_embedding", return_value=[[0.0] * 768]) as embed, \
              patch("app.querying.generate_response._create_client", return_value=manager):
-            output = run_query(question)
+            output = run_query(question, scope="samples")
 
         embed.assert_called_once_with([question], purpose="query")
         dense_module.retrieve_chunks.assert_called_once_with([0.0] * 768)
