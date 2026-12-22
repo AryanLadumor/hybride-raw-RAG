@@ -1,0 +1,50 @@
+Dario Gabriele Amodei (born January 13, 1983) is an American artificial intelligence (AI) entrepreneur and researcher, who is the co-founder and CEO of Anthropic, the company behind the large language model series Claude. At over US$1.5 trillion as of November 2026, Anthropic is one of the most valuable AI pure play companies, rivaled by OpenAI. As of November 2026, Bloomberg Billionaires Index estimates his net worth to be $21.6 billion.
+
+Amodei earned a doctorate in biophysics from Princeton University. From 2014 to 2016, he worked on machine learning at Baidu and Google Brain. He joined OpenAI, where he led an AI safety team and a team studying scaling laws, and became the vice president of research. At OpenAI, he worked on the development of GPT-2, GPT-3, and reinforcement learning from human feedback. He and his sister Daniela Amodei left OpenAI following a dispute with the company leadership. In 2021, Dario co-founded Anthropic along with Daniela and five other former senior members of OpenAI.
+
+Amodei has led an AI safety culture at Anthropic, and has expressed a probability of catastrophic harm from AI at 10–25%.[1] He has advocated for democratic nations to maintain an AI lead to deter authoritarian nations, especially China, via advanced military AI and semiconductor export controls.[2][3][4] Since 2026, Amodei has called for coordinating to slow down AI development, especially recursive self-improvement, while engaging China in arms control-analogous diplomacy.[4]
+
+Time listed Amodei as one of the world's 100 most influential people in 2025 and 2026, and named him its 2026 Person of the Year.[5]
+
+Early life
+Dario Amodei was born on January 13, 1983 in San Francisco. His sister, Daniela, was born four years later.[6] His father, Riccardo Amodei, an Italian leather craftsman from Massa Marittima, Tuscany, died of hepatitis C when Dario was 23 years old.[6][7][8] His mother, Elena Engel, a Jewish American born in Chicago, worked as a project manager for library renovations.[9][10]
+
+Dario grew up in San Francisco and graduated from Lowell High School.[9] As a student Dario told classmates and teachers he was worried Y2K could crash the world's computer systems and cause havoc.[9][11] He was a member of the USA Physics Olympiad team in 2000.[12] He also ran on the Lowell cross country and track teams, coming in 3rd at San Francisco All-City in the 800 meters in 2001.[13][14] Amodei began college at Caltech, where he worked with Tom Tombrello as one of his Physics 11 students. In 2004, he transferred to Stanford University, where he received in 2006 a bachelor's degree in physics.[15][9] He became a Hertz fellow and received a doctorate in biophysics and computational neuroscience from Princeton University. In 2011, he started studying cancer cells as a postdoctoral researcher at the Stanford University School of Medicine.[16][9]
+
+Amodei became interested in the writings of Ray Kurzweil and Eliezer Yudkowsky, especially their works on the singularity and transhumanism.[9] A high-school friend said he regularly talked about topics such as neural interfaces, mind uploads, and the prospect of indefinite human lifespans.[13] In 2008, he became active on the email lists and forums of GiveWell, a global health charity evaluator.[9]
+
+Career
+From November 2014 until October 2015, he worked at the Chinese technology company Baidu.[17]
+
+In 2015, he joined Google Brain.[9] He co-published in 2016 the paper "Concrete Problems in AI Safety".[9]
+
+In 2016, Amodei joined OpenAI, where he led an AI safety team and a team studying scaling laws.[9] He was the vice president of research at OpenAI.[18] He contributed to the development of GPT-2, GPT-3, and reinforcement learning from human feedback.[19][20] He and his sister Daniela conflicted with OpenAI's president Greg Brockman and its CEO Sam Altman. In 2020, they left OpenAI along with nine other employees.[9][21]
+
+Anthropic
+In 2021, Dario co-founded Anthropic along with Daniela and five other former senior members of OpenAI including Jared Kaplan and Chris Olah.[22][23][24] In November 2023, the board of directors of OpenAI approached Amodei about replacing Sam Altman and potentially merging the two startups. Amodei declined both offers.[25]
+
+Time magazine listed Amodei as one of the world's 100 most influential people in 2025,[26] and again in 2026 alongside Daniela.[27] He also was named as one of the "Architects of AI" for Time's Person of the Year.[28]
+
+As of May 2026, Anthropic has an estimated value of $965 billion,[29] with Forbes estimating Amodei's net worth to be $15.5 billion.[30] As of November 2026, Bloomberg Billionaires Index estimates his net worth to be $21.6 billion.[31]
+
+
+Amodei meeting with Japanese prime minister Sanae Takaichi on October 29, 2025
+In September 2026, Amodei called for the technology industry to slow the pace of AI development and said Anthropic would allow independent evaluators permanent access to its models to assess whether the company was following its safety commitments.[32] In Anthropic's IPO financials and prospectus release, it was disclosed that Amodei's compensation package in 2025 tallied $18 million, including stocks.[33] Their IPO is valued at $2 trillion as of October 2026.[34] Anthropic launched its IPO on November 19, 2026. At over US$1.5 trillion as of November 2026, Anthropic is one of the most valuable AI pure play companies, rivaled by OpenAI.[35]
+
+The Wall Street Journal stated that at Anthropic, Amodei serves as "ideological leader", with only one direct report, while his sister Daniela, the President and board chair, "oversees day-to-day operations and manages the executive team."[36]
+
+Dispute with the Department of Defense
+Main article: Anthropic–United States Department of Defense dispute
+In February 2026, Amodei refused to remove a contractual ban on Claude usage for mass domestic surveillance or fully autonomous weapons, as requested by Pete Hegseth's Department of Defense (DoD). Anthropic was subsequently labeled a DoD "supply-chain risk" and the Trump administration ordered US agencies to stop using Claude. The Pentagon denied interest in such use cases but insisted on unrestricted access.[37] The DoD's actions have been condemned as illegal retaliation against protected speech with several organizations filing amicus briefs supporting Anthropic.[38] On March 26, 2026, a federal judge issued a temporary injunction against the DoD, agreeing that their actions appeared to be "classic First Amendment retaliation."[39]
+
+Views
+Friends and colleagues described Amodei's worldview as shaped by rationalism and effective altruism.[9]
+
+Amodei has promoted an AI safety culture at Anthropic, and has expressed a probability of catastrophic harm from AI at 10–25%.[1] Amodei has advocated for democratic nations to maintain a lead in the AI arms race to deter authoritarian nations, especially China.[2][3][4] Since 2026, Amodei has also called for a slowdown of AI development, especially recursive self-improvement by democratic states, while engaging China in arms control-analogous diplomacy.[4]
+
+In October 2024, Amodei published an essay titled "Machines of Loving Grace", in which he speculated about how AI could radically improve human welfare.[2]
+
+In January 2026, Amodei published a follow-up essay titled "The Adolescence of Technology", which focuses on the risks posed by powerful AI.[40] According to Amodei, AI systems may develop goals or behaviors misaligned with human intentions. Another stated risk involves AI allowing people without specialized training to create biological weapons or weapons of mass destruction.[41] Amodei also said that AI could enable authoritarian governments to conduct unprecedented surveillance, deploy autonomous weapons, and engage in mass propaganda. He described the Chinese Communist Party as the greatest threat in this regard, arguing that democracies must maintain AI leadership to prevent a "global totalitarian dictatorship".[42]
+
+Personal life
+In 2014, Amodei was diagnosed with testicular cancer and made a full recovery following chemotherapy treatment.[9] Amodei began dating Camilla Clark in 2014 and married her in 2022.[43] Clark has been an influential advisor to Amodei at Anthropic, and helped the company to secure investment in 2021 from her ex-boyfriend, former Google CEO Eric Schmidt.[44] She was also active as an entrepreneur herself and in 2011 unsuccessfully attempted to win Jeffrey Epstein as an investor for a women-focused "free luxury porn" business she had founded.[44][43]
